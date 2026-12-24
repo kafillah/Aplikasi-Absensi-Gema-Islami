@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Absensi Madrasah Gema Islami</title>
+  <desc id="desc">Logo hijau pendidikan untuk aplikasi absensi Madrasah Gema Islami</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B6B4A"/>
+      <stop offset="1" stop-color="#064B36"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="20" y="20" width="380" height="380" rx="96" fill="url(#bg)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
+    <path d="M104 164v-38c0-14 12-26 26-26h38"/>
+    <path d="M316 164v-38c0-14-12-26-26-26h-38"/>
+    <path d="M104 256v38c0 14 12 26 26 26h38"/>
+    <path d="M316 256v38c0 14-12 26-26 26h-38"/>
+  </g>
+  <circle cx="210" cy="156" r="42" fill="#FFFFFF"/>
+  <path d="M136 276c6-48 34-76 74-76s68 28 74 76c2 13-9 24-22 24H158c-13 0-24-11-22-24Z" fill="#FFFFFF"/>
+  <path d="M112 314c38-20 72-20 98 0v52c-32-16-66-16-98 0v-52Z" fill="#FFFFFF"/>
+  <path d="M308 314c-38-20-72-20-98 0v52c32-16 66-16 98 0v-52Z" fill="#EAF7EF"/>
+  <path d="M210 314v52" stroke="#0B6B4A" stroke-width="7"/>
+  <circle cx="322" cy="294" r="40" fill="#B08D2B" stroke="#FFFFFF" stroke-width="7"/>
+  <path d="m302 294 12 12 28-31" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="470" y="178" fill="#0B6B4A" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="700" letter-spacing="2">GEMA ISLAMI</text>
+  <text x="476" y="246" fill="#52665B" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="4">ABSENSI SISWA MADRASAH</text>
+  <rect x="476" y="278" width="112" height="8" rx="4" fill="#B08D2B"/>
+  <text x="476" y="336" fill="#52665B" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400">Di bawah naungan Kementerian Agama</text>
+</svg>
